@@ -2,15 +2,17 @@ package blatt41.A03;
 
 public class mainServer {
     public static void main(String[] args) {
-        while(true){
-            try {
-                int port = 6767;
-                RegisterServer server = new RegisterServer(port);
+        String message = "";
+        try {
+            int port = 6767;
+            RegisterServer server = new RegisterServer(port,message);
+
+            while(true) {
                 server.start();
-            } catch (Exception e) {
-                System.out.println(e.getMessage());
+                System.out.println("\n\n---------- NEW SESSION -----------");
             }
-            System.out.println("\n\n---------- NEW SESSION -----------");
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
         }
     }
 }
