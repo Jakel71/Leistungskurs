@@ -1,6 +1,6 @@
 package blatt41.A02;
 
-import blatt41.A01.Nachricht;
+import blatt41.aufgabe01.Nachricht;
 
 import java.net.*;
 

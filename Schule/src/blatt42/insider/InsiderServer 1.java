@@ -1,6 +1,6 @@
-package blatt42.createGame;
+package blatt42.insider;
 
-import blatt41.A01.MessageHandler;
+import blatt41.aufgabe01.MessageHandler;
 
 import java.io.IOException;
 import java.net.ServerSocket;
@@ -94,6 +94,7 @@ public class InsiderServer {
                     else {
                         mh.sendMessage("NACK", "Lobby doesn't exist");
                     }
+
                     break;
                 case "STR": // start game (msg = username)
                     joinedPlayers.remove(activeLobbies.indexOf(ip +  "," + arr[1] + ";"));
@@ -102,4 +103,5 @@ public class InsiderServer {
             }
         }
     }
+
 }

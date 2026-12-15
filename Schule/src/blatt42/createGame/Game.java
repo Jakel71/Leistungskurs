@@ -1,6 +1,6 @@
 package blatt42.createGame;
 
-import blatt41.A01.MessageHandler;
+import blatt41.aufgabe01.MessageHandler;
 
 import java.io.IOException;
 import java.net.*;
@@ -80,7 +80,7 @@ public class Game {
                                     }
                                     break;
                                 case "USR":
-                                    username = received[1];
+                                    this.username = received[1];
                                     mh.sendMessage("ACK", "");
                                     break;
                             }

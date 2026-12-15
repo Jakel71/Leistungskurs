@@ -1,4 +1,4 @@
-package blatt41.A01;
+package blatt41.aufgabe01;
 
 import java.io.BufferedReader;
 import java.io.IOException;
